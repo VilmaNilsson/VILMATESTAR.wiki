@@ -7,22 +7,11 @@
 1. [Niklas](#niklas)
 
 ## Vilma
-MASSA
-S
-S
-D
-S
-F
-SAFD
-A
-SF
-AS
-F
-AFS
-# k
-# pdf
-
-AF
+MASSA text.
+nu testar vi att koda lite.
+```javascript
+const hej = "Vilma", 10
+```
 
 ## Niklas
 twjnanf
