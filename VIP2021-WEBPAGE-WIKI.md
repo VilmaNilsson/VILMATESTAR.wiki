@@ -1,1 +1,0 @@
-Our common guidelines for how we write code can be found here.
