@@ -1,2 +1,0 @@
-Welcome to the VILMATESTAR wiki!
-LOCH TEXT HEJ HOPÅPÅPÅPÅP
